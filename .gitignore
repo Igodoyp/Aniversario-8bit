@@ -1,0 +1,13 @@
+.vercel
+.DS_Store
+Thumbs.db
+ESTADO-PROYECTO.md
+node_modules/
+salidas/*.png
+.agent/
+.agents/
+.claude/
+.gemini/
+.impeccable/
+
+.vercel
